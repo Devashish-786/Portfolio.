@@ -1,47 +1,66 @@
-⚡ Devashish Anant — Swiss Kinetic Emerald Portfolio
+<div align="center">
 
-Welcome to the official repository for my personal developer portfolio website. Engineered with the Swiss Kinetic Emerald aesthetic (Space Grotesk, JetBrains Mono, and Instrument Serif), this portfolio features a 60–120 FPS Greenish Molecular & Particle Attraction Canvas and showcases my foundational and advanced engineering projects.
+# Devashish Anant — Portfolio
 
-👨‍💻 Identity
+### Swiss Kinetic Emerald · DA—26
 
-Name: Devashish Anant (DA—26)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-Academic Program: 1st-Year B.Tech in Computer Science & Engineering (CSE)
+[![Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-one-gamma-bibr45rvnf.vercel.app) [![Netlify](https://img.shields.io/badge/Live-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://fascinating-salamander-4e55e1.netlify.app)
 
-Institution: Medi-Caps University, Indore, Madhya Pradesh, India
+</div>
 
-Coordinates: 22.7196° N, 75.8577° E // INDORE, IN
+---
 
-Direct Email: devashishanant4@gmail.com
+## 📖 Overview
 
-🛠️ Projects Archive
+My personal portfolio: a dark, Swiss-typography, emerald design with an interactive kinetic-particle background (cursor scatter, click bursts, connecting threads) and working in-page demos of every project — APEX GP, CampusPulse, Scientific Calculator and Tic-Tac-Toe. No stock photos, no lorem ipsum, no generic gradients.
 
-Tier 01 // Basic & Foundational Projects
+## ✨ Features
 
-Scientific Calculator in HTML (DEPLOYED // HTML5 + CSS3)
+- 🎆 Interactive kinetic particles with cursor/touch physics and reduced-motion support
+- 🧩 Working live demos embedded in-page
+- 🔢 Numbered sections, mono labels, Indore coordinates motif
+- 📱 Fully responsive, accessible focus states
 
-Precision scientific calculator built with semantic HTML5, CSS3 Grid, and JavaScript math expression parsing (sin, cos, tan, log, exponentials, and bracket precedence).
+## 🛠️ Tech Stack
 
-Tic-Tac-Toe Strategy Game (DEPLOYED // GAME LOGIC)
+- **HTML5 / CSS3 / Vanilla JavaScript** — single-file build, zero dependencies
+- **Hosting:** Vercel + Netlify
 
-Interactive 3×3 matrix strategy game featuring deterministic state management, instant 8-axis win/draw vector detection, and animated winning strike-through highlights.
+## 🚀 Live Demo
 
-Tier 02 // Advanced Systems & Active R&D Pipeline
+[![Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-one-gamma-bibr45rvnf.vercel.app) [![Netlify](https://img.shields.io/badge/Live-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://fascinating-salamander-4e55e1.netlify.app)
 
-Formula 1 Telemetry & Race Strategy Simulation (IN PROGRESS // ACTIVE R&D)
+## 💻 Getting Started
 
-Motorsport physics and pit-wall strategy simulation modeling multi-car lap-time telemetry, tire compound thermal degradation curves (Soft / Medium / Hard), fuel-load mass delta calculations, and DRS overtake zones.
+No build step — this is a static site.
 
-And Many More Coming Soon... (INCUBATING // LAB PIPELINE)
+```bash
+git clone https://github.com/Devashish-786/portfolio.git
+cd portfolio
+# open index.html in your browser, or serve it:
+npx serve .
+```
 
-Upcoming C++ Data Structures & Algorithms visualizers, Python automation scripts, and interactive web architectures.
+## 📁 Project Structure
 
-🚀 Technical Arsenal (Languages Pursuing)
+```
+portfolio/
+├── index.html   # complete single-file site
+└── README.md
+```
 
-01 // HTML5 Architecture: Semantic DOM structure, accessibility, and HTML5 Canvas integration.
+## 🗺️ Roadmap
 
-02 // Modern CSS3: Swiss grid systems, Flexbox & Grid layouts, and responsive motion.
+- [ ] Add LinkedIn and resume download
+- [ ] Blog / build-log section
+- [ ] More project missions as they ship
 
-03 // Python: Scripting, simulation modeling, and computational logic.
+## 📄 License
 
-04 // DSA in C++: Data Structures & Algorithms, STL containers, pointers, and Big-O complexity optimization.
+Released under the [MIT License](LICENSE) © Devashish Anant.
+
+---
+
+<div align="center">*Build. Learn. Improve. — Devashish Anant · Medi-Caps University, Indore*</div>
